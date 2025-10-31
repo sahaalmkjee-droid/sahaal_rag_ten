@@ -1,0 +1,257 @@
+
+ .App {
+  text-align: center;
+  
+  /* --- 1. Ensure it covers the full screen height --- */
+  min-height: 100vh;
+  width: 100%;
+
+  /* --- 2. Apply the Vertical Gradient --- */
+  background: linear-gradient(
+   135deg, /* Angle of the gradient */
+    #aee0f8 0%, /* Lightest White-ish */
+    #5cacfc 50%, /* Soft Pink/Peach */
+    #b9eff7 100% /* Light Cream/Yellow */
+  );
+}
+
+
+
+
+
+.App-header {
+  
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: rgb(0, 0, 0);
+}
+
+/* Style for the Main White Upload Box */
+.centered-white-box {
+  /* Dimensions */
+  width: 50vw;
+  height: 50vh;
+  
+  /* Appearance */
+  background-color: rgb(255, 255, 255); 
+  border-radius: 25px; 
+  
+  /* --- Key Style: Dashed Border --- */
+  border: 2px dashed #a0a0a0; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  
+  /* Layout: Left Alignment */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers items vertically */
+  align-items: flex-start; /* Aligns items to the LEFT */
+  padding-left: 40px; /* Space from the left edge */
+  padding-right: 40px;
+  text-align: left;
+}
+
+.centered-white-box :hover {
+  border-color: #c51a1a;
+  background-color: #adbab3; /* Darker gray on hover */
+}
+
+.centered-white-box1 {
+  /* Dimensions */
+  width: 50vw;
+  height: 10vh;
+  
+  /* Appearance */
+  background-color: rgb(255, 255, 255); 
+  border-radius: 25px; 
+  
+  /* --- Key Style: Dashed Border --- */
+  border: 2px dashed #a0a0a0; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  
+  /* Layout: Left Alignment */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers items vertically */
+  align-items: flex-start; /* Aligns items to the LEFT */
+  padding-left: 40px; /* Space from the left edge */
+  padding-right: 40px;
+  text-align: left;
+}
+
+.centered-white-box1 h2,
+.centered-white-box1 p {
+    text-align: left;
+    width: 100%; /* Important for text alignment to work fully */
+    margin-left: 0;
+}
+
+
+
+.centered-white-box1 {
+  /* Dimensions */
+  width: 50vw;
+  height: 10vh;
+  
+  /* Appearance */
+  background-color: rgb(255, 255, 255); 
+  border-radius: 25px; 
+  
+  /* --- Key Style: Dashed Border --- */
+  border: 2px dashed #a0a0a0; 
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  
+  /* Layout: Left Alignment */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centers items vertically */
+  align-items: flex-start; /* Aligns items to the LEFT */
+  padding-left: 40px; /* Space from the left edge */
+  padding-right: 40px;
+  text-align: left;
+}
+
+
+
+
+
+/* Style for the new PDF button */
+.upload-pdf-button {
+  background-color: #77b2ff; /* A red color often associated with PDF/Adobe */
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 2px 50px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.upload-pdf-button:hover {
+  background-color: #56ffa5;
+}
+
+
+
+
+.upload-button {
+  background-color: #77b2ff;; 
+  color: rgb(255, 255, 255);
+  padding: 8px 27px;
+  border: none;
+  border-radius: 12px; 
+  cursor: pointer; 
+  font-size: 1.1em;
+  font-weight: 600;
+  margin-top: 1opx;
+  transition: background-color 0.2s ease;
+}
+.upload-button:hover {
+  background-color: #3bff73; 
+}
+
+
+
+/* Style for displaying the count of uploaded PDFs */
+.uploaded-files-list {
+  margin-top: 9px;
+  padding: 1px 27px;
+  border: 2px dashed #32ffcc;
+  border-radius: 9px;
+  background-color: #77b2ff;; 
+  font-size: 14px;
+}
+
+.uploaded-files-list h2 
+{
+  width: 100%; /* Important for text alignment to work fully */
+
+  color: rgb(255, 255, 255);
+}
+
+
+/* Style for the static rectangle container */
+.display-uploaded-pdfs {
+
+  width: 55vw;
+  height: 30vh;
+
+  
+  
+  /* Soft, slightly translucent background to match theme */
+  background-color: rgba(255, 255, 255, 0.9);
+  
+  /* Subtle, modern border */
+  border: 1px solid #cefff8; 
+  border-radius: 12px;
+  
+  /* Subtle shadow for depth */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+  
+  /* Ensure it has space to breathe */;
+}
+
+.display-uploaded-pdfs h4 {
+  font-size: 1.1rem;
+  color: #8bfff5; /* Uses the reddish tone from your buttons for emphasis */
+  margin-bottom: 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #ffe9e9; /* Very light pink separator */
+}
+
+
+.file-name-list {
+  list-style: none; /* Remove default bullets */
+  padding: 0;
+  margin: 0;
+  max-height: 180px; /* Keep it compact, scrollable */
+  overflow-y: auto;
+}
+
+.file-name-list li {
+  padding: 10px 0;
+  font-size: 15px;
+  color: #333;
+  
+  /* Use Flexbox for clean left/right alignment */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  /* A smooth, transition hover effect */
+  transition: background-color 0.2s ease;
+  
+  border-bottom: 1px dashed #f5f5f5; /* Very subtle dashed line */
+}
+
+/* Hover effect for a professional look */
+.file-name-list li:hover {
+  background-color: #fffaf7; /* A very slight highlight on hover */
+  border-radius: 4px;
+}
+
+.file-name-list li:last-child {
+  border-bottom: none; /* No line under the last item */
+}
+
+/* Style for the file name text */
+.file-name-list li strong {
+  font-weight: 500; /* Not too bold */
+  max-width: 75%; /* Limit width to prevent name wrapping over size */
+  overflow: hidden;
+  text-overflow: ellipsis; /* Add "..." if the name is too long */
+  white-space: nowrap;
+}
+
+/* Style for the file size text */
+.file-name-list li span {
+  font-size: 11px;
+  color: #888;
+  flex-shrink: 0; /* Prevents size text from shrinking */
+}
+
+
+/*taailwimd*/
